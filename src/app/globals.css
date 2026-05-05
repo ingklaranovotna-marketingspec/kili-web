@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  --background: hsl(140, 10%, 97%);
+  --foreground: hsl(150, 30%, 12%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(150, 30%, 12%);
+  --primary: hsl(148, 62%, 28%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(88, 52%, 50%);
+  --secondary-foreground: hsl(0, 0%, 100%);
+  --muted: hsl(140, 12%, 92%);
+  --muted-foreground: hsl(150, 12%, 45%);
+  --accent: hsl(82, 55%, 45%);
+  --border: hsl(140, 14%, 87%);
+  --destructive: hsl(0, 84.2%, 60.2%);
+  --wood-bg: hsl(100, 20%, 95%);
+  --radius: 0.5rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-wood-bg: var(--wood-bg);
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), sans-serif;
+}
+
+* {
+  border-color: var(--border);
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-space-grotesk), sans-serif;
+}
+
+.section-padding {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+.container-narrow {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
